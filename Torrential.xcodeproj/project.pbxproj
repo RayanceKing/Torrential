@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4536F1732FB32D3E00965AA2 /* TorrentialCore in Frameworks */ = {isa = PBXBuildFile; productRef = A00000030000000030000003 /* TorrentialCore */; };
+		4536F1742FB32D3E00965AA2 /* TorrentialUI in Frameworks */ = {isa = PBXBuildFile; productRef = A00000040000000040000004 /* TorrentialUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4536F03E2FB2F71D00965AA2 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4536F1742FB32D3E00965AA2 /* TorrentialUI in Frameworks */,
+				4536F1732FB32D3E00965AA2 /* TorrentialCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,8 @@
 			);
 			name = Torrential;
 			packageProductDependencies = (
+				A00000030000000030000003 /* TorrentialCore */,
+				A00000040000000040000004 /* TorrentialUI */,
 			);
 			productName = Torrential;
 			productReference = 4536F02C2FB2F71C00965AA2 /* Torrential.app */;
@@ -208,6 +217,10 @@
 			);
 			mainGroup = 4536F0232FB2F71C00965AA2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A00000010000000010000001 /* XCLocalSwiftPackageReference "Packages/TorrentialCore" */,
+				A00000020000000020000002 /* XCLocalSwiftPackageReference "Packages/TorrentialUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4536F02D2FB2F71C00965AA2 /* Products */;
 			projectDirPath = "";
@@ -296,6 +309,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Torrential/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -306,10 +320,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.stuwang.Torrential;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -341,6 +355,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Torrential/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -351,10 +366,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.stuwang.Torrential;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -630,6 +645,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A00000010000000010000001 /* XCLocalSwiftPackageReference "Packages/TorrentialCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TorrentialCore;
+		};
+		A00000020000000020000002 /* XCLocalSwiftPackageReference "Packages/TorrentialUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TorrentialUI;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A00000030000000030000003 /* TorrentialCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A00000010000000010000001 /* XCLocalSwiftPackageReference "Packages/TorrentialCore" */;
+			productName = TorrentialCore;
+		};
+		A00000040000000040000004 /* TorrentialUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A00000020000000020000002 /* XCLocalSwiftPackageReference "Packages/TorrentialUI" */;
+			productName = TorrentialUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4536F0242FB2F71C00965AA2 /* Project object */;
 }
